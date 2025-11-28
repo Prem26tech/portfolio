@@ -1,0 +1,9 @@
+/* Simple animation helpers and preloader styles */
+.preloader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:var(--bg);z-index:9999;transition:opacity .4s ease}
+.preloader.hidden{opacity:0;pointer-events:none;visibility:hidden}
+.loader .logo{width:88px;height:88px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:28px;background:linear-gradient(135deg,var(--accent),#06b6d4);color:#fff;box-shadow:0 8px 30px rgba(0,0,0,0.5);animation:pop .9s infinite alternate}
+@keyframes pop{from{transform:translateY(0) scale(1)}to{transform:translateY(-8px) scale(1.03)}}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .6s cubic-bezier(.2,.9,.2,1), transform .6s cubic-bezier(.2,.9,.2,1)}
+.reveal.show{opacity:1;transform:none}

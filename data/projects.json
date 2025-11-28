@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Portfolio UI (this)",
+    "description": "Single-file portfolio base \u2014 editable, responsive, no build step.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JS"
+    ],
+    "live": "",
+    "repo": ""
+  },
+  {
+    "title": "Todo Minimal",
+    "description": "Vanilla JS todo with localStorage syncing and clean UX.",
+    "tags": [
+      "JS",
+      "UX"
+    ],
+    "live": "",
+    "repo": ""
+  }
+]

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PREM WADEKAR — Portfolio</title>
+  <meta name="description" content="PREM WADEKAR — Frontend Developer. Turning ideas into fast, modern & dangerously good-looking websites." />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="loader">
+      <div class="logo">PW</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">PW</div>
+      <div class="brand-text">
+        <h1>PREM WADEKAR</h1>
+        <p class="tagline">Frontend Developer • Turning ideas into fast, modern & dangerously good-looking websites.</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul id="navList" class="nav-list">
+        <li><a href="#home" data-link>Home</a></li>
+        <li><a href="#projects" data-link>Projects</a></li>
+        <li><a href="#resume" data-link>Resume</a></li>
+        <li><a href="#contact" data-link>Contact</a></li>
+        <li><button id="themeToggle" class="btn-theme" aria-pressed="false">Theme</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2 id="heroHeading">I build fast, modern & dangerously good-looking websites.</h2>
+        <p class="lead">I’m a frontend developer who loves crafting visually clean websites that feel as good as they look. I focus on polished UI, smooth user experiences and writing code that’s both elegant and reliable. I keep building side-projects to stay sharp and explore new ideas. Always open for freelance work and collabs that bring bold concepts to life.</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn ghost" href="#projects">Projects</a>
+        </div>
+
+        <div class="skills card">
+          <h3>Skills</h3>
+          <div class="skill"><span>HTML</span><span>95%</span><div class="bar"><i style="width:95%"></i></div></div>
+          <div class="skill"><span>CSS</span><span>92%</span><div class="bar"><i style="width:92%"></i></div></div>
+          <div class="skill"><span>JavaScript</span><span>85%</span><div class="bar"><i style="width:85%"></i></div></div>
+          <p class="muted note">Editable — update <code>data/projects.json</code> and <code>index.html</code> as you learn.</p>
+        </div>
+      </div>
+
+      <aside class="hero-right card">
+        <div class="avatar">PW</div>
+        <p class="muted">Frontend • UI • Little bit of chaos</p>
+        <div class="availability">Available for freelance • Open to collabs</div>
+      </aside>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h3>Projects</h3>
+        <p class="muted">Projects are auto-generated from <code>data/projects.json</code>. Add your entries there.</p>
+      </div>
+
+      <div id="projectsList" class="projects-grid" aria-live="polite">
+        <!-- JS will populate -->
+      </div>
+    </section>
+
+    <section id="resume" class="section card">
+      <h3>Resume</h3>
+      <p class="muted">Embedded viewer + download.</p>
+      <div class="resume-embed">
+        <iframe src="resume/resume.pdf" title="Resume" loading="lazy"></iframe>
+      </div>
+      <div class="row">
+        <a id="downloadResume" class="btn" href="resume/resume.pdf" download>Download Resume</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head"><h3>Contact</h3><p class="muted">Use the form — it sends email directly (FormSubmit used as fallback).</p></div>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="card contact-form">
+          <label>
+            <span class="label-text">Name</span>
+            <input name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            <span class="label-text">Email</span>
+            <input name="email" type="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            <span class="label-text">Message</span>
+            <textarea name="message" rows="5" required placeholder="Say hi"></textarea>
+          </label>
+          <div class="row">
+            <button type="submit" class="btn">Send</button>
+            <button type="button" id="clearForm" class="btn ghost">Clear</button>
+          </div>
+          <p id="contactNote" class="muted small">This form will try to send using an API; if not configured, it will fallback to FormSubmit mailto-style.</p>
+        </form>
+
+        <div class="card quick-links">
+          <h4>Quick links</h4>
+          <a id="github" href="https://github.com/Prem26tech" target="_blank" rel="noopener">GitHub → Prem26tech</a>
+          <a id="linkedin" href="#" target="_blank" rel="noopener">LinkedIn → (add later)</a>
+          <a id="emailLink" href="mailto:prem.wadekar2612@gmail.com">Email → prem.wadekar2612@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>Built with ❤️ • HTML CSS JS</div>
+    <div>© <span id="year"></span> PREM WADEKAR</div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
